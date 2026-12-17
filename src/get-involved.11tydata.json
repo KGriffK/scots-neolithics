@@ -1,6 +1,7 @@
 {
   "layout": "page.njk",
   "title": "How to get involved",
+  "icon": "people",
   "permalink": "/get-involved/",
   "description": "Join the Largs Neolithic Tombsters, or have your own tomb and team of carers included in the Society.",
   "formSubject": "Getting involved",

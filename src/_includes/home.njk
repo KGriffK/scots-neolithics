@@ -32,7 +32,7 @@ layout: base.njk
   </section>
 
   <section class="card find" aria-labelledby="find-h">
-    <h2 id="find-h">How to find it</h2>
+    <h2 id="find-h"><img class="h-icon" src="{{ '/media/icon-compass.svg' | url }}" alt="" width="48" height="48">How to find it</h2>
     <dl class="facts">
       <div>
         <dt>what3words</dt>
@@ -47,7 +47,7 @@ layout: base.njk
   </section>
 
   <section aria-labelledby="team-h">
-    <h2 id="team-h">Largs Neolithic Tombsters</h2>
+    <h2 id="team-h"><img class="h-icon" src="{{ '/media/icon-people.svg' | url }}" alt="" width="48" height="48">Largs Neolithic Tombsters</h2>
     <ul class="grid team">
       {% for m in team.members %}
         <li class="card">
@@ -59,7 +59,7 @@ layout: base.njk
   </section>
 
   <section aria-labelledby="more-h">
-    <h2 id="more-h">Find out more about the tomb</h2>
+    <h2 id="more-h"><img class="h-icon" src="{{ '/media/icon-dolmen.svg' | url }}" alt="" width="48" height="48">Find out more about the tomb</h2>
     <ul class="links">
       {% for r in friends.resources %}
         <li><a href="{{ r.url }}" rel="noopener noreferrer">{{ r.name }}</a></li>
@@ -70,7 +70,7 @@ layout: base.njk
 
   {% if collections.posts.length %}
   <section aria-labelledby="news-h">
-    <h2 id="news-h">Latest news</h2>
+    <h2 id="news-h"><img class="h-icon" src="{{ '/media/icon-news.svg' | url }}" alt="" width="48" height="48">Latest news</h2>
     <div class="grid">
       {% for post in collections.posts | head(3) %}
         {% include "post-card.njk" %}

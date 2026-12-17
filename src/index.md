@@ -8,7 +8,7 @@ The founding members are focused on the Haylie Neolithic Tomb (Clyde Chambered C
 
 Requests for free guided tours are invited. We are also keen to grow the community across Scotland.
 
-## Find the tombs
+<h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Find the tombs</h2>
 
 The Megalithic Portal, a separate website, keeps a free, worldwide map of ancient sites. Here is the map, already zoomed in on Largs:
 

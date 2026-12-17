@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 <div class="wrap prose page">
-  <h1>{{ title }}</h1>
+  <h1>{% if icon %}<img class="h-icon" src="{{ ('/media/icon-' + icon + '.svg') | url }}" alt="" width="48" height="48">{% endif %}{{ title }}</h1>
   {{ content | safe }}
   {% if formSubject %}
     <form class="form" action="https://api.web3forms.com/submit" method="POST">
