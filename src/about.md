@@ -15,7 +15,7 @@ To better understand the lives of the people who created the tombs.
 
 ## Membership
 
-Membership is open to all with an interest in neolithic tombs: their origins, history, exploration and upkeep. If you would like to learn more about the Society and potentially joining, please send us a message through the form on the [Get involved page]({{ '/get-involved/' | url }}).
+Membership is open to all with an interest in neolithic tombs: their origins, history, exploration and upkeep. Membership is informal, and each person contributes according to their ability and interest. If you would like to learn more about the Society and potentially joining, please send us a message through the form on the [Get involved page]({{ '/get-involved/' | url }}).
 
 ## Photographs
 

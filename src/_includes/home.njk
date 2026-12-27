@@ -2,6 +2,12 @@
 layout: base.njk
 ---
 <section class="hero">
+  <picture>
+    <source media="(max-width: 40rem)" srcset="{{ '/Images/Hero_Image_mobile.webp' | url }}" type="image/webp">
+    <source srcset="{{ '/Images/Hero_Image.avif' | url }}" type="image/avif">
+    <img class="hero-img" src="{{ '/Images/Hero_Image.jpg' | url }}" width="1774" height="887" fetchpriority="high" decoding="async" alt="A painted scene of a dolmen on a grassy hillside above a sea loch at sunset.">
+  </picture>
+  <div class="hero-shade"></div>
   <div class="wrap hero-text">
     <h1>{{ tagline }}</h1>
     <p class="lead">{{ subtitle }}</p>
@@ -10,20 +16,7 @@ layout: base.njk
       <a class="btn btn-ghost" href="{{ '/get-involved/' | url }}">Get involved</a>
     </p>
   </div>
-  <svg class="hero-art" viewBox="0 0 1200 240" aria-hidden="true" focusable="false">
-    <circle class="sun" cx="930" cy="78" r="30"/>
-    <path class="hill-far" d="M0 240V160C170 118 330 150 500 128S850 96 1010 138s140-12 190-26V240Z"/>
-    <rect class="menhir" x="196" y="128" width="16" height="60" rx="5"/>
-    <rect class="menhir" x="228" y="140" width="14" height="48" rx="5"/>
-    <path class="hill-near" d="M0 240V196C250 174 450 188 600 178S950 164 1200 190V240Z"/>
-    <path class="cairn" d="M400 206C424 134 508 92 600 92S776 134 800 206Z"/>
-    <path class="cairn-shade" d="M600 92C690 92 776 134 800 206H640C650 160 630 120 600 92Z"/>
-    <rect class="door" x="574" y="158" width="52" height="48"/>
-    <rect class="lintel" x="564" y="148" width="72" height="14" rx="4"/>
-    <rect class="stone" x="564" y="158" width="12" height="48" rx="3"/>
-    <rect class="stone" x="624" y="158" width="12" height="48" rx="3"/>
-    <rect class="menhir" x="900" y="150" width="14" height="50" rx="5"/>
-  </svg>
+  <p class="credit">Community contribution, based on a photograph by David Kelly (Stevouk)</p>
 </section>
 
 <div class="wrap">

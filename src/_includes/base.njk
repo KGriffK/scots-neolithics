@@ -8,13 +8,24 @@
   <meta name="referrer" content="no-referrer">
   <title>{{ title + " | " if title }}{{ site.name }}</title>
   <meta name="description" content="{{ description or site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ title + ' | ' if title }}{{ site.name }}">
+  <meta property="og:description" content="{{ description or site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/Images/Hero_Image.jpg">
+  <meta property="og:image:alt" content="A painted scene of a dolmen on a grassy hillside above a sea loch at sunset.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/webp" href="{{ '/Images/clyde-tombsters-favicon.webp' | url }}">
+  <link rel="apple-touch-icon" href="{{ '/Images/clyde-tombsters-favicon_ios.png' | url }}">
   <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="{{ '/' | url }}">{{ site.name }}</a>
+      <a class="brand" href="{{ '/' | url }}"><img class="brand-logo" src="{{ '/Images/Menu_Logo_Menu.webp' | url }}" width="72" height="72" alt=""><span>{{ site.name }}</span></a>
       <nav aria-label="Main">
         {% for item in nav %}
           <a href="{{ item.url | url }}"{% if page.url == item.url or (item.url == '/news/' and page.url.startsWith('/posts/')) %} aria-current="page"{% endif %}>{{ item.title }}</a>

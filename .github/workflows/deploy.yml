@@ -24,10 +24,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Use "/" instead if you attach a custom domain.
+      # Custom domain in use, so the site is served from the root.
       - run: npx eleventy
         env:
-          PATH_PREFIX: /${{ github.event.repository.name }}/
+          PATH_PREFIX: /
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

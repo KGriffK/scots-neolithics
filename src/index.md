@@ -28,3 +28,5 @@ The Megalithic Portal, a separate website, keeps a free, worldwide map of ancien
 Zoom out and you will find tombs right across Scotland. We would love you to enjoy them, but please look after them: no digging, no metal detecting, and leave only footprints.
 
 Wanting to add a tomb of your own? We have a short guide on our [map page]({{ '/map/' | url }}).
+
+Wikipedia keeps a list of all the <a href="https://en.wikipedia.org/wiki/Scheduled_monuments_in_North_Ayrshire" rel="noopener noreferrer">scheduled monuments in North Ayrshire</a>, the legally protected sites in the area.

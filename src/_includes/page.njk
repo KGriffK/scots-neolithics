@@ -2,7 +2,8 @@
 layout: base.njk
 ---
 <div class="wrap prose page">
-  <h1>{% if icon %}<img class="h-icon" src="{{ ('/media/icon-' + icon + '.svg') | url }}" alt="" width="48" height="48">{% endif %}{{ title }}</h1>
+  {% if seal %}<img class="seal" src="{{ seal | url }}" width="256" height="256" decoding="async" alt="{{ sealAlt }}">{% endif %}
+  <h1{% if seal %} class="sm"{% endif %}>{% if icon %}<img class="h-icon" src="{{ ('/media/icon-' + icon + '.svg') | url }}" alt="" width="48" height="48">{% endif %}{{ title }}</h1>
   {{ content | safe }}
   {% if formSubject %}
     <form class="form" action="https://api.web3forms.com/submit" method="POST">

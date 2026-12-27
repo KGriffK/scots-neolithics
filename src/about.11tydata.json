@@ -3,5 +3,7 @@
   "title": "About the Society",
   "icon": "dolmen",
   "permalink": "/about/",
+  "seal": "/Images/About_Seal.webp",
+  "sealAlt": "The seal of the Society of Clyde Neolithic Tombsters: an engraving-style drawing of a dolmen on a grassy shore beside the Clyde, with a sailing boat and hills behind, ringed by the society's name.",
   "description": "The charter, mission, rules and membership of the Society of Clyde Neolithic Tombsters."
 }
