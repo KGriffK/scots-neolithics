@@ -1,4 +1,4 @@
-# Scottish Society of Neolithic Tombsters
+# Society of Clyde Neolithic Tombsters
 
 Static site built with Eleventy, hosted on GitHub Pages, edited through Pages CMS.
 

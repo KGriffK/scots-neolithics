@@ -76,6 +76,9 @@ nav a:hover, nav a[aria-current="page"] { color: #fff; border-bottom-color: #e3a
 .btn-light { background: #f6f1e6; color: #1c3535; border-color: #f6f1e6; }
 .btn-ghost { background: transparent; color: #f6f1e6; border-color: #f6f1e6; }
 .notice { padding: .5rem .75rem; border-left: 4px solid var(--accent); background: var(--surface); }
+.notice.hes { padding: 1rem 1.25rem; margin: 0 0 1.5rem; border: 1px solid var(--line); border-left-width: 6px; border-radius: 6px; font-size: 1.05rem; }
+.notice.hes p { margin: 0 0 .5rem; }
+.notice.hes .actions { margin: .5rem 0 0; }
 
 /* Forms */
 .form { margin-top: 2rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
@@ -92,6 +95,10 @@ nav a:hover, nav a[aria-current="page"] { color: #fff; border-bottom-color: #e3a
 .page h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1.25rem; }
 .intro { padding-top: 2.5rem; font-size: 1.15rem; }
 .back { margin: 0 0 1rem; }
+
+.photo { margin: 1.5rem 0; }
+.photo img { display: block; max-width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+.photo figcaption { color: var(--muted); font-size: .9rem; margin-top: .4rem; }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1.1rem 1.25rem; }
 .find { margin-top: 2rem; border-left: 5px solid var(--accent); }

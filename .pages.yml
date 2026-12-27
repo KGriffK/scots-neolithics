@@ -47,6 +47,15 @@ content:
         label: Text
         type: rich-text
 
+  - name: about
+    label: About page
+    type: file
+    path: src/about.md
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+
   - name: tour
     label: Request a tour page
     type: file
