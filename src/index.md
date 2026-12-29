@@ -19,14 +19,10 @@ The role of the Largs Neolithic Tombsters is to maintain the physical appearance
 
 The tomb is registered with AS under its ‘Adopt-a-Monument’ scheme.
 
-<h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Find the tombs</h2>
+<h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Tombs of interest</h2>
 
-The Megalithic Portal, a separate website, keeps a free, worldwide map of ancient sites. Here is the map, already zoomed in on Largs:
+We are building a catalogue of neolithic tombs on the Clyde and nearby islands, from Largs to Bute and Arran.
 
-<p class="actions"><a class="btn" href="https://www.megalithic.co.uk/leaflet_megalith_map.php#13/55.7854/-4.8426" rel="noopener noreferrer">Open the tomb map</a></p>
+<p class="actions"><a class="btn" href="{{ '/tombs/' | url }}">See the tombs</a></p>
 
-Zoom out and you will find tombs right across Scotland. We would love you to enjoy them, but please look after them: no digging, no metal detecting, and leave only footprints.
-
-Wanting to add a tomb of your own? We have a short guide on our [map page]({{ '/map/' | url }}).
-
-Wikipedia keeps a list of all the <a href="https://en.wikipedia.org/wiki/Scheduled_monuments_in_North_Ayrshire" rel="noopener noreferrer">scheduled monuments in North Ayrshire</a>, the legally protected sites in the area.
+Please look after the tombs you visit: no digging, no metal detecting, and leave only footprints. Wikipedia also keeps a list of all the <a href="https://en.wikipedia.org/wiki/Scheduled_monuments_in_North_Ayrshire" rel="noopener noreferrer">scheduled monuments in North Ayrshire</a>, the legally protected sites in the area.

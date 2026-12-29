@@ -56,6 +56,41 @@ content:
         label: Text
         type: rich-text
 
+  - name: tombs
+    label: Tombs of interest
+    type: file
+    path: src/_data/tombs.json
+    format: json
+    fields:
+      - name: groups
+        label: Areas
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Area name
+            type: string
+          - name: tombs
+            label: Tombs
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Tomb name
+                type: string
+              - name: area
+                label: Place
+                type: string
+              - name: summary
+                label: Short description
+                type: text
+              - name: url
+                label: Website address
+                type: string
+              - name: linkLabel
+                label: Link text
+                type: string
+
   - name: tour
     label: Request a tour page
     type: file

@@ -2,7 +2,7 @@
   { "title": "Home", "url": "/" },
   { "title": "About", "url": "/about/" },
   { "title": "News", "url": "/news/" },
-  { "title": "Map", "url": "/map/" },
+  { "title": "Tombs", "url": "/tombs/" },
   { "title": "Request a tour", "url": "/tour/" },
   { "title": "Get involved", "url": "/get-involved/" },
   { "title": "Friends", "url": "/friends/" }

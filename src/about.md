@@ -30,6 +30,6 @@ Membership is open to all with an interest in neolithic tombs: their origins, hi
 </figure>
 
 <figure class="photo">
-  <img src="{{ '/Images/Haylie Neolithic Tomb info panel.jpg' | url }}" width="2000" height="1413" loading="lazy" decoding="async" alt="The information panel at the tomb, titled Haylie Chambered Tomb, an ancestral tomb of the Neolithic first farmers. It has text about the tomb, a reconstruction of the cairn, and a painted panorama of Largs from 1832.">
-  <figcaption>The information panel at the Haylie Chambered Tomb, provided with North Ayrshire Council and Archaeology Scotland.</figcaption>
+  <a href="{{ '/Images/Haylie%20Neolithic%20Tomb%20info%20panel.jpg' | url }}"><img src="{{ '/Images/Haylie Neolithic Tomb info panel.jpg' | url }}" width="2000" height="1413" loading="lazy" decoding="async" alt="The information panel at the tomb, titled Haylie Chambered Tomb, an ancestral tomb of the Neolithic first farmers. It has text about the tomb, a reconstruction of the cairn, and a painted panorama of Largs from 1832."></a>
+  <figcaption>The information panel at the Haylie Chambered Tomb, provided with North Ayrshire Council and Archaeology Scotland. Tap or click the picture to open it full size.</figcaption>
 </figure>

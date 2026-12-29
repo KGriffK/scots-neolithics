@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#243f36">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'self' https://api.web3forms.com">
   <meta name="referrer" content="no-referrer">
   <title>{{ title + " | " if title }}{{ site.name }}</title>
@@ -26,7 +27,9 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="{{ '/' | url }}"><img class="brand-logo" src="{{ '/Images/Menu_Logo_Menu.webp' | url }}" width="72" height="72" alt=""><span>{{ site.name }}</span></a>
-      <nav aria-label="Main">
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label class="nav-btn" for="nav-toggle">Menu</label>
+      <nav id="site-nav" aria-label="Main">
         {% for item in nav %}
           <a href="{{ item.url | url }}"{% if page.url == item.url or (item.url == '/news/' and page.url.startsWith('/posts/')) %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}
@@ -39,6 +42,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>{{ site.name }}. Informal, free to join, and entirely run by volunteers.</p>
+      <p class="footer-links"><a href="{{ '/get-involved/' | url }}">Get in touch</a> <a href="{{ '/about/' | url }}">About the Society</a> <a href="https://www.historicenvironment.scot/" rel="noopener noreferrer">Historic Environment Scotland</a></p>
       <p>This site uses no cookies, no tracking and no scripts.</p>
     </div>
   </footer>

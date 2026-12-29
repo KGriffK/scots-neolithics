@@ -24,6 +24,18 @@ layout: base.njk
     {{ content | safe }}
   </section>
 
+  {% if collections.posts.length %}
+  <section aria-labelledby="news-h">
+    <h2 id="news-h"><img class="h-icon" src="{{ '/media/icon-news.svg' | url }}" alt="" width="48" height="48">Latest news</h2>
+    <div class="grid">
+      {% for post in collections.posts | head(3) %}
+        {% include "post-card.njk" %}
+      {% endfor %}
+    </div>
+    <p><a href="{{ '/news/' | url }}">All news &rarr;</a></p>
+  </section>
+  {% endif %}
+
   <section class="card find" aria-labelledby="find-h">
     <h2 id="find-h"><img class="h-icon" src="{{ '/media/icon-compass.svg' | url }}" alt="" width="48" height="48">How to find it</h2>
     <dl class="facts">
@@ -60,16 +72,4 @@ layout: base.njk
     </ul>
     <p><a href="{{ '/friends/' | url }}">Our friends and supporters &rarr;</a></p>
   </section>
-
-  {% if collections.posts.length %}
-  <section aria-labelledby="news-h">
-    <h2 id="news-h"><img class="h-icon" src="{{ '/media/icon-news.svg' | url }}" alt="" width="48" height="48">Latest news</h2>
-    <div class="grid">
-      {% for post in collections.posts | head(3) %}
-        {% include "post-card.njk" %}
-      {% endfor %}
-    </div>
-    <p><a href="{{ '/news/' | url }}">All news &rarr;</a></p>
-  </section>
-  {% endif %}
 </div>
