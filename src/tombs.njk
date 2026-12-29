@@ -3,16 +3,49 @@ layout: page.njk
 title: Tombs of interest
 icon: dolmen
 permalink: /tombs/
-description: A growing catalogue of neolithic tombs on the shores of the Clyde Estuary and nearby islands, with links to the Megalithic Portal.
+description: A growing catalogue of neolithic tombs on the shores of the Clyde Estuary and nearby islands, starting with the Haylie Neolithic Tomb in Largs.
 ---
-<p>This catalogue is just getting started. It lists neolithic tombs on or near the Clyde, with a link to find out more about each one. We will add more detail as we speak with the people who look after these sites.</p>
+<p>This is the start of a catalogue of neolithic tombs on or near the Clyde. We begin with the Haylie Neolithic Tomb in Largs, then list other sites with a link to find out more about each. More detail will be added as we speak with the people who look after these sites.</p>
+
+<h2 id="haylie">Haylie Neolithic Tomb</h2>
+
+<p>The Haylie Neolithic Tomb (Clyde Chambered Cairn) in Largs is under the informal care of the Largs Neolithic Tombsters, led by the custodian, Gordon Black.</p>
+
+<p>The role of the Largs Neolithic Tombsters is to maintain the physical appearance of the remains of the tomb, primarily by tending the encroaching foliage and removing any litter (very little), and to promote and assist in any future formal archaeological investigation. All archaeological work will be led by Archaeology Scotland (AS) and approved by Historic Environment Scotland (HES).</p>
+
+<p>The tomb is registered with AS under its ‘Adopt-a-Monument’ scheme.</p>
+
+<section class="card find" aria-labelledby="find-h">
+  <h3 id="find-h"><img class="h-icon" src="{{ '/media/icon-compass.svg' | url }}" alt="" width="48" height="48">How to find it</h3>
+  <dl class="facts">
+    <div>
+      <dt>what3words</dt>
+      <dd><a href="https://what3words.com/{{ site.what3words }}" rel="noopener noreferrer"><span class="mono">///{{ site.what3words }}</span></a></dd>
+    </div>
+    <div>
+      <dt>OS grid reference</dt>
+      <dd><span class="mono">{{ site.gridRef }}</span></dd>
+    </div>
+  </dl>
+  <p class="muted">The what3words link opens their website. You can also type the three words into the what3words app. The grid reference works on any Ordnance Survey map.</p>
+</section>
+
+<h3 class="group">Find out more about the Haylie Tomb</h3>
+<ul class="links">
+  {% for r in friends.resources %}
+  <li><a href="{{ r.url }}" rel="noopener noreferrer">{{ r.name }}</a></li>
+  {% endfor %}
+</ul>
+<p>See also <a href="{{ '/friends/' | url }}">our friends and supporters</a>.</p>
+
+<h2>Other tombs near the Clyde</h2>
 
 {% for g in tombs.groups %}
-<h2>{{ g.name }}</h2>
+<h3 class="group">{{ g.name }}</h3>
 <ul class="grid">
   {% for t in g.tombs %}
   <li class="card tomb">
-    <h3>{{ t.name }}</h3>
+    <h4>{{ t.name }}</h4>
     <p>{{ t.summary }}</p>
     <p><a href="{{ t.url }}" rel="noopener noreferrer">{{ t.linkLabel or "Find out more" }} &rarr;</a></p>
   </li>
@@ -22,4 +55,5 @@ description: A growing catalogue of neolithic tombs on the shores of the Clyde E
 
 <h2>Find more tombs</h2>
 <p>The Megalithic Portal keeps a free map of ancient sites. Our <a href="{{ '/map/' | url }}">map page</a> shows how to open it and how to add a tomb of your own.</p>
+<p>Wikipedia also keeps a list of all the <a href="https://en.wikipedia.org/wiki/Scheduled_monuments_in_North_Ayrshire" rel="noopener noreferrer">scheduled monuments in North Ayrshire</a>, the legally protected sites in the area.</p>
 <p>Many tombs are protected by law. Please do not dig, use a metal detector, or move any stones.</p>

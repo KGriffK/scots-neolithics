@@ -11,18 +11,10 @@ The Society of Clyde Neolithic Tombsters is an informal society, free to join, f
 
 Requests for free guided tours are invited. We are also keen to grow the community across Scotland.
 
-<h2><img class="h-icon" src="{{ '/media/icon-dolmen.svg' | url }}" alt="" width="48" height="48">Haylie Neolithic Tomb</h2>
-
-The Haylie Neolithic Tomb (Clyde Chambered Cairn) in Largs is under the informal care of the Largs Neolithic Tombsters, led by the self-appointed custodian, Gordon Black.
-
-The role of the Largs Neolithic Tombsters is to maintain the physical appearance of the remains of the tomb, primarily by tending the encroaching foliage and removing any litter (very little), and to promote and assist in any future formal archaeological investigation. All archaeological work will be led by Archaeology Scotland (AS) and approved by Historic Environment Scotland (HES).
-
-The tomb is registered with AS under its ‘Adopt-a-Monument’ scheme.
-
 <h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Tombs of interest</h2>
 
-We are building a catalogue of neolithic tombs on the Clyde and nearby islands, from Largs to Bute and Arran.
+We are building a catalogue of neolithic tombs on the Clyde and nearby islands, from Largs to Bute and Arran. It starts with the Haylie Neolithic Tomb in Largs, which is looked after by the Largs Neolithic Tombsters.
 
 <p class="actions"><a class="btn" href="{{ '/tombs/' | url }}">See the tombs</a></p>
 
-Please look after the tombs you visit: no digging, no metal detecting, and leave only footprints. Wikipedia also keeps a list of all the <a href="https://en.wikipedia.org/wiki/Scheduled_monuments_in_North_Ayrshire" rel="noopener noreferrer">scheduled monuments in North Ayrshire</a>, the legally protected sites in the area.
+Please look after the tombs you visit: no digging, no metal detecting, and leave only footprints.
