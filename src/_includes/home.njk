@@ -3,17 +3,17 @@ layout: base.njk
 ---
 <section class="hero">
   <picture>
-    <source media="(max-width: 40rem)" srcset="{{ '/Images/Hero_Image_mobile.webp' | url }}" type="image/webp">
-    <source srcset="{{ '/Images/Hero_Image.avif' | url }}" type="image/avif">
-    <img class="hero-img" src="{{ '/Images/Hero_Image.jpg' | url }}" width="1774" height="887" fetchpriority="high" decoding="async" alt="A painted scene of a dolmen on a grassy hillside above a sea loch at sunset.">
+    <source media="(max-width: 40rem)" srcset="/media/hero-image-mobile.webp" type="image/webp">
+    <source srcset="/media/hero-image.avif" type="image/avif">
+    <img class="hero-img" src="/media/hero-image.jpg" width="1774" height="887" fetchpriority="high" decoding="async" alt="A painted scene of a dolmen on a grassy hillside above a sea loch at sunset.">
   </picture>
   <div class="hero-shade"></div>
   <div class="wrap hero-text">
     <h1>{{ tagline }}</h1>
     <p class="lead">{{ subtitle }}</p>
     <p class="actions">
-      <a class="btn btn-light" href="{{ '/tour/' | url }}">Request a tour</a>
-      <a class="btn btn-ghost" href="{{ '/get-involved/' | url }}">Get involved</a>
+      <a class="btn btn-light" href="/tour/">Request a tour</a>
+      <a class="btn btn-ghost" href="/get-involved/">Get involved</a>
     </p>
   </div>
   <p class="credit">Community contribution, based on a photograph by David Kelly (Stevouk)</p>
@@ -28,21 +28,21 @@ layout: base.njk
       <p class="actions"><a class="btn" href="https://www.historicenvironment.scot/" rel="noopener noreferrer">Visit the HES website</a></p>
     </div>
 
-    <h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Tombs of interest</h2>
+    <h2><img class="h-icon" src="/media/icon-cairn.svg" alt="" width="48" height="48">Tombs of interest</h2>
     {% if tombsText %}<p>{{ tombsText }}</p>{% endif %}
-    <p class="actions"><a class="btn" href="{{ '/tombs/' | url }}">See the tombs</a></p>
+    <p class="actions"><a class="btn" href="/tombs/">See the tombs</a></p>
     {% if careText %}<p>{{ careText }}</p>{% endif %}
   </section>
 
   {% if collections.posts.length %}
   <section aria-labelledby="news-h">
-    <h2 id="news-h"><img class="h-icon" src="{{ '/media/icon-news.svg' | url }}" alt="" width="48" height="48">Latest news</h2>
+    <h2 id="news-h"><img class="h-icon" src="/media/icon-news.svg" alt="" width="48" height="48">Latest news</h2>
     <div class="grid">
       {% for post in collections.posts | head(3) %}
         {% include "post-card.njk" %}
       {% endfor %}
     </div>
-    <p><a href="{{ '/news/' | url }}">All news &rarr;</a></p>
+    <p><a href="/news/">All news &rarr;</a></p>
   </section>
   {% endif %}
 </div>

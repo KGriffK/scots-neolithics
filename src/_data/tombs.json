@@ -5,7 +5,6 @@
       "tombs": [
         {
           "name": "Haylie Neolithic Tomb",
-          "area": "Largs",
           "summary": "Chambered cairn on Castle Hill, cared for by the Largs Neolithic Tombsters.",
           "url": "https://www.megalithic.co.uk/article.php?sid=5351",
           "linkLabel": "View on the Megalithic Portal"
@@ -17,28 +16,24 @@
       "tombs": [
         {
           "name": "Glecknabae",
-          "area": "Isle of Bute",
           "summary": "Chambered cairn on the west side of Bute.",
           "url": "https://www.megalithic.co.uk/article.php?sid=5373",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "Carnbaan",
-          "area": "Isle of Bute",
           "summary": "Long chambered cairn on the west side of Bute.",
           "url": "https://www.megalithic.co.uk/article.php?sid=5372",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "St Michael",
-          "area": "Isle of Bute",
           "summary": "Chambered cairn near the ruined chapel of St Michael at Kilmichael, on the west side of Bute.",
           "url": "https://www.themodernantiquarian.com/site/5174/st-michaels",
           "linkLabel": "View on The Modern Antiquarian"
         },
         {
           "name": "Glenvoidean",
-          "area": "Isle of Bute",
           "summary": "Chambered cairn on the west side of Bute.",
           "url": "https://www.megalithic.co.uk/article.php?sid=7841",
           "linkLabel": "View on the Megalithic Portal"
@@ -50,35 +45,30 @@
       "tombs": [
         {
           "name": "Giant’s Grave",
-          "area": "Isle of Arran",
           "summary": "A pair of chambered cairns above Whiting Bay.",
           "url": "https://www.megalithic.co.uk/article.php?sid=5365",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "Sannox",
-          "area": "Isle of Arran",
           "summary": "A large, partly destroyed chambered cairn above the North Sannox Burn, close to the car park.",
           "url": "https://www.megalithic.co.uk/article.php?sid=10254",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "Moss Farm",
-          "area": "Isle of Arran",
           "summary": "A ruined chambered cairn beside the path to Machrie Moor, on the west side of Arran.",
           "url": "https://www.megalithic.co.uk/article.php?sid=35813",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "Monamore",
-          "area": "Isle of Arran",
           "summary": "Chambered cairn, also known as Meallach’s Grave, near Lamlash.",
           "url": "https://www.megalithic.co.uk/article.php?sid=564331413",
           "linkLabel": "View on the Megalithic Portal"
         },
         {
           "name": "Torrylin",
-          "area": "Isle of Arran",
           "summary": "Clyde-type chambered cairn near Kilmory in the south of Arran, with its burial chamber still exposed.",
           "url": "https://www.historicenvironment.scot/visit/all/torrylin-cairn/",
           "linkLabel": "View on the Historic Environment Scotland website"

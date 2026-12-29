@@ -2,36 +2,9 @@
 layout: base.njk
 ---
 <div class="wrap prose page">
-  {% if seal %}<img class="seal" src="{{ seal | url }}" width="256" height="256" decoding="async" alt="{{ sealAlt }}">{% endif %}
-  <h1{% if seal %} class="sm"{% endif %}>{% if icon %}<img class="h-icon" src="{{ ('/media/icon-' + icon + '.svg') | url }}" alt="" width="48" height="48">{% endif %}{{ title }}</h1>
+  {% if seal %}<img class="seal" src="{{ seal }}" width="256" height="256" decoding="async" alt="{{ sealAlt }}">{% endif %}
+  <h1{% if seal %} class="small-title"{% endif %}>{% if icon %}<img class="h-icon" src="/media/icon-{{ icon }}.svg" alt="" width="48" height="48">{% endif %}{{ title }}</h1>
   {{ content | safe }}
-  {% if formSubject %}
-    <form class="form" action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="{{ site.formKey }}">
-      <input type="hidden" name="subject" value="{{ formSubject }}">
-      <input type="hidden" name="from_name" value="{{ site.name }} website">
-      <input type="hidden" name="redirect" value="{{ site.url }}/thanks/">
-      <p class="hp" aria-hidden="true"><label>Leave this box empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
-      <p>
-        <label for="f-name">Your name</label>
-        <input id="f-name" name="name" type="text" required autocomplete="name" maxlength="100">
-      </p>
-      <p>
-        <label for="f-email">Your email address</label>
-        <input id="f-email" name="email" type="email" required autocomplete="email" maxlength="200">
-      </p>
-      {% for f in formExtras %}
-      <p>
-        <label for="f-extra-{{ loop.index }}">{{ f.label }}</label>
-        <input id="f-extra-{{ loop.index }}" name="{{ f.label }}" type="text" maxlength="200">
-      </p>
-      {% endfor %}
-      <p>
-        <label for="f-message">{{ formMessageLabel or "Your message" }}</label>
-        <textarea id="f-message" name="message" rows="6" required maxlength="3000"></textarea>
-      </p>
-      <p class="actions"><button class="btn" type="submit">Send</button></p>
-      <p class="muted small">Your message is delivered to the Society by email through the Web3Forms service. We only use your details to reply to you.</p>
-    </form>
-  {% endif %}
+  {# Pages that set "formSubject" in their .11tydata.json file get the contact form. #}
+  {% if formSubject %}{% include "contact-form.njk" %}{% endif %}
 </div>

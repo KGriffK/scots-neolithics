@@ -62,6 +62,27 @@ content:
         label: Text
         type: rich-text
 
+  - name: aboutPhotos
+    label: About page photos
+    type: file
+    path: src/_data/aboutPhotos.json
+    format: json
+    fields:
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: alt
+            label: Description of the photo, for people who cannot see it
+            type: text
+          - name: caption
+            label: Caption
+            type: string
+
   - name: tombs
     label: Tombs of interest
     type: file
@@ -83,9 +104,6 @@ content:
             fields:
               - name: name
                 label: Tomb name
-                type: string
-              - name: area
-                label: Place
                 type: string
               - name: summary
                 label: Short description
@@ -110,6 +128,24 @@ content:
     label: Get involved page
     type: file
     path: src/get-involved.md
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: map
+    label: Tomb map page
+    type: file
+    path: src/map.md
+    fields:
+      - name: body
+        label: Text (keep the line that starts with <p class="actions"> as it is, because it makes the button)
+        type: text
+
+  - name: thanks
+    label: Thank-you page (shown after a form is sent)
+    type: file
+    path: src/thanks.md
     fields:
       - name: body
         label: Text
