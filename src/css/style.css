@@ -129,7 +129,7 @@ nav a:hover, nav a[aria-current="page"] { color: #fff; border-bottom-color: #e3a
 
 /* Small screens and tablets: the menu folds away behind a labelled Menu button (no scripts needed) */
 .nav-toggle, .nav-btn { display: none; }
-@media (max-width: 64rem) {
+@media (max-width: 40rem) {
   .bar { flex-wrap: wrap; flex-direction: row; gap: .5rem 1rem; padding-top: .75rem; padding-bottom: .75rem; }
   .brand { flex: 1 1 0; min-width: 0; font-size: 1.2rem; gap: .7rem; }
   .brand span { max-width: none; }
