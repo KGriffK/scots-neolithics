@@ -1,5 +1,5 @@
 {
-  "layout": "page.njk",
+  "layout": "about.njk",
   "title": "About the Society",
   "icon": "dolmen",
   "permalink": "/about/",

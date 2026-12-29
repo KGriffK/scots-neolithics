@@ -22,6 +22,16 @@ layout: base.njk
 <div class="wrap">
   <section class="prose intro">
     {{ content | safe }}
+
+    <div class="notice hes">
+      <p><strong>Questions about the Haylie Tomb or other Scottish monuments?</strong> Historic Environment Scotland (HES) is the best place to start. The Haylie Tomb is a Scheduled Monument, and HES approves any archaeological work.</p>
+      <p class="actions"><a class="btn" href="https://www.historicenvironment.scot/" rel="noopener noreferrer">Visit the HES website</a></p>
+    </div>
+
+    <h2><img class="h-icon" src="{{ '/media/icon-cairn.svg' | url }}" alt="" width="48" height="48">Tombs of interest</h2>
+    {% if tombsText %}<p>{{ tombsText }}</p>{% endif %}
+    <p class="actions"><a class="btn" href="{{ '/tombs/' | url }}">See the tombs</a></p>
+    {% if careText %}<p>{{ careText }}</p>{% endif %}
   </section>
 
   {% if collections.posts.length %}

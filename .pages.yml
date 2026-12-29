@@ -44,8 +44,14 @@ content:
         label: Sub-headline
         type: string
       - name: body
-        label: Text
+        label: Introduction
         type: rich-text
+      - name: tombsText
+        label: Text under "Tombs of interest"
+        type: text
+      - name: careText
+        label: Closing note under the tombs button
+        type: text
 
   - name: about
     label: About page
