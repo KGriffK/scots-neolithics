@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 ---
+{# The home page. Its text comes from src/index.md ("Home page text" in Pages CMS). Headings and button labels are set here. #}
 <section class="hero">
   <picture>
     <source media="(max-width: 40rem)" srcset="/media/hero-image-mobile.webp" type="image/webp">
@@ -16,7 +17,7 @@ layout: base.njk
       <a class="btn btn-ghost" href="/get-involved/">Get involved</a>
     </p>
   </div>
-  <p class="credit">Community contribution, based on a photograph by David Kelly (Stevouk)</p>
+  {% if heroCredit %}<p class="credit">{{ heroCredit }}</p>{% endif %}
 </section>
 
 <div class="wrap">
@@ -24,7 +25,7 @@ layout: base.njk
     {{ content | safe }}
 
     <div class="notice hes">
-      <p><strong>Questions about the Haylie Tomb or other Scottish monuments?</strong> Historic Environment Scotland (HES) is the best place to start. The Haylie Tomb is a Scheduled Monument, and HES approves any archaeological work.</p>
+      {{ hesNotice | markdown | safe }}
       <p class="actions"><a class="btn" href="https://www.historicenvironment.scot/" rel="noopener noreferrer">Visit the HES website</a></p>
     </div>
 

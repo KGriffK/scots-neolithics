@@ -27,15 +27,15 @@ The site updates about two minutes later.
 
 From Pages CMS you can edit:
 
-- news posts
-- the home, About, Request a tour, Get involved, tomb map and thank-you pages
+- news posts, and the text at the top of the News page
+- the text on the home, Tombs, About, Request a tour, Get involved, tomb map and thank-you pages
 - the About page photos
 - the lists of tombs, team members, friends and links
 - the grid reference and what3words address for the Haylie Tomb
 
 A few things can only be changed by editing files on GitHub. Open the file on https://github.com, press the pencil icon, make the change, then press "Commit changes".
 
-- The text on the Tombs page is in `src/tombs.njk`. Edit the words between the `<p>` and `</p>` tags and leave the rest alone.
+- Headings and button labels are in the page templates in `src/_includes/`, for example `home.njk` and `tombs.njk`.
 - The menu is in `src/_data/nav.json`.
 - The footer is at the bottom of `src/_includes/base.njk`.
 - Colours and fonts are in `src/css/style.css`.
@@ -53,7 +53,7 @@ src/css/style.css      the look of the site
 .github/workflows/     the instructions GitHub follows to build the site
 ```
 
-Files ending in `.11tydata.json` hold each page's title, address and settings. For example, `tour.11tydata.json` sets up the extra boxes on the tour form.
+Files ending in `.11tydata.json` hold each page's title, address and settings. For example, `tour.11tydata.json` sets up the extra boxes on the tour form. Some pages have their own layout of the same name in `src/_includes/`. For example, the Tombs page text is in `src/tombs.md` and its layout is `src/_includes/tombs.njk`.
 
 ## If something goes wrong
 

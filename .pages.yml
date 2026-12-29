@@ -32,6 +32,15 @@ content:
         label: Text
         type: rich-text
 
+  - name: newsPage
+    label: News page
+    type: file
+    path: src/news.md
+    fields:
+      - name: body
+        label: Text above the list of posts
+        type: rich-text
+
   - name: home
     label: Home page text
     type: file
@@ -43,8 +52,16 @@ content:
       - name: subtitle
         label: Sub-headline
         type: string
+      - name: heroCredit
+        label: Picture credit
+        description: The small print in the corner of the big picture.
+        type: string
       - name: body
         label: Introduction
+        type: rich-text
+      - name: hesNotice
+        label: Historic Environment Scotland box
+        description: The boxed note under the introduction. The button to the HES website stays underneath.
         type: rich-text
       - name: tombsText
         label: Text under "Tombs of interest"
@@ -82,6 +99,31 @@ content:
           - name: caption
             label: Caption
             type: string
+
+  - name: tombsPage
+    label: Tombs page text
+    type: file
+    path: src/tombs.md
+    fields:
+      - name: intro
+        label: Introduction
+        description: At the top of the page.
+        type: rich-text
+      - name: haylie
+        label: Haylie Neolithic Tomb
+        description: Under the "Haylie Neolithic Tomb" heading, beside the Tombsters cartoon.
+        type: rich-text
+      - name: getInTouch
+        label: Get in touch, before the list
+        description: The list of tombs that follows is made automatically from "Tombs of interest".
+        type: rich-text
+      - name: getInTouchAfter
+        label: Get in touch, after the list
+        type: rich-text
+      - name: findMore
+        label: Find more tombs
+        description: At the bottom of the page.
+        type: rich-text
 
   - name: tombs
     label: Tombs of interest
@@ -139,7 +181,8 @@ content:
     path: src/map.md
     fields:
       - name: body
-        label: Text (keep the line that starts with <p class="actions"> as it is, because it makes the button)
+        label: Text
+        description: This box shows the formatting codes. Leave the line starting with <p class="actions"> as it is, because it makes the "Open the tomb map" button.
         type: text
 
   - name: thanks

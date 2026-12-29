@@ -1,9 +1,9 @@
 ---
 layout: page.njk
-title: News
-icon: news
-permalink: /news/
 ---
+{# The News page. The text at the top comes from src/news.md ("News page" in Pages CMS).
+   The posts come from src/posts/, one file per post ("News posts" in Pages CMS). #}
+{{ content | safe }}
 {% if collections.posts.length == 0 %}
   <p>Nothing posted yet.</p>
 {% endif %}
